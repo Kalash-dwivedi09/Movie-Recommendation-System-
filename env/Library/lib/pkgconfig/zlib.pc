@@ -1,0 +1,13 @@
+prefix=C:/Project/ML Movie Recommendation System/env/Library
+exec_prefix=C:/Project/ML Movie Recommendation System/env/Library
+libdir=C:/Project/ML Movie Recommendation System/env/Library/lib
+sharedlibdir=C:/Project/ML Movie Recommendation System/env/Library/lib
+includedir=C:/Project/ML Movie Recommendation System/env/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.3.1
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
