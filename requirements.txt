@@ -1,8 +1,4 @@
-### dependency
 numpy
 pandas
 scikit-learn
 streamlit
-
-### local packages -
--e . 
